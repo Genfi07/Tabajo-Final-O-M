@@ -1,5 +1,3 @@
-# Tabajo-Final-O-M
-Proyecto final Univeristario
 Resumen del Proyecto
 
 El proyecto es un sitio web universitario profesional para el Grupo 3, diseñado para la asignatura “Tecnología y Servicios de Internet” en la Universidad O&M. Presenta el trabajo del equipo, incluyendo informes, portafolios individuales y proyectos destacados, promoviendo la colaboración y el trabajo en equipo a través de un diseño moderno e interactivo.
